@@ -1,0 +1,35 @@
+header{
+    display: flex;
+    justify-content: center;
+    background-color: crimson;
+    padding: 0;
+    margin: 13px;
+}
+body{
+    background-color: black;
+}
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 15px; 
+  width: 90%;
+  margin: 0 auto; 
+}
+
+.galeria img {
+  width: 100%;
+  border: 3px solid #ff0044; 
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ff0044;
+}
+footer{
+    display: flex;
+    justify-content: center;
+    background-color:crimson ;
+}
+

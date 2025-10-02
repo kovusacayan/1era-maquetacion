@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://kit.fontawesome.com/27b03fd5df.js" crossorigin="anonymous"></script>
+    
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+    />
+   
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <a href="index.html">
+            <img
+              class="logo"
+              src="assets/—Pngtree—ninja gamer mascot esport logo_6212706.png"
+              alt="Logo"
+          /></a>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#productos">Productos</a></li>
+         <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div>
+      <h1>Power Gaming</h1>
+    </div>
+    <main>
+      <div id="carouselExampleControls" class="carousel slide">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              class="d-block w-100"
+              src="assets/vista-de-la-configuracion-de-la-mesa-de-juego-iluminada-con-neon-con-teclado.jpg"
+              alt="First slide"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="d-block w-100"
+              src="assets/configuracion-de-juego-definitiva.jpg"
+              alt="Second slide"
+            />
+          </div>
+          <div class="carousel-item">
+            <img
+              class="d-block w-100"
+              src="assets/configuracion-de-juegos-con-controlador-y-auriculares.jpg"
+              alt="Third slide"
+            />
+          </div>
+        </div>
+      
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleControls"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Anterior</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleControls"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Siguiente</span>
+        </button>
+      </div>
+    </main>
+    
+    <h2 class="titulo">NUESTROS PRODUCTOS</h2>
+    <article class="card-wrapper"> 
+      <div class="card" >
+        <img src="https://redragon.es/content/uploads/2022/04/K616-PNGHQ-1.png" alt="teclado">
+        <p> TECLADO SHADOWSTRIKE </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      <div class="card" >
+        <img src="https://redragon.es/content/uploads/2021/06/COBRA.png" alt="mouse">
+        <p> MOUSE HONEYCOMB </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      <div class="card" >
+        <img src="https://etchile.net/wp-content/uploads/2023/05/cougar_mars-v2_02.jpg" alt="escritorio">
+        <p> ESCRITORIO ORBIT </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      <div class="card" >
+        <img src="https://shenlong.com.ar/resources/users-uploads/galleries/256/productos/sch-rgb155-red.png" alt="silla">
+        <p> SILLA CYBERNEST </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      <div class="card" >
+        <img src="https://i5.walmartimages.com/seo/Gamrombo-Wireless-PC-Gaming-Controller-with-RGB-LED-Light-Compatible-with-PC-Nintendo-Switch-Mobile-Phone-iPhone-Samsung-TV-Tesla-Black_d359722f-9034-4649-b07f-7b3ad4bd788c.24e0e49d5dbb66b856ffe7cb8cf50bcc.jpeg" alt="joystick">
+        <p> JOYSTICK RAGESTICK </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      <div class="card" >
+        <img src="https://maxihogar.vtexassets.com/arquivos/ids/163337/Auriculares-Gamer-Xtrike-Me-GH-890-RGB.jpg?v=637902885204700000" alt="auriculares">
+        <p> AURICULARES RED ECHO </p>
+        <a class="btn-more-card" href="#">Ver mas...</a>
+      </div>
+      
+    </article>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+   <section id="comunicate" >
+            <h2 class="comentario">ENVIANOS TUS COMENTARIOS</h2>
+            <form>
+              <label for="name">NOMBRE</label>
+              <input type="text" name="name">
+              
+              <label for="email">TELEFONO</label>
+              <input type="text" name="email">
+              
+              <label for="email">EMAIL</label>
+              <input type="text" name="email">
+              
+              <label for="message">COMENTARIO</label>
+              <textarea name="message"></textarea>
+
+               <label for="opcion"></label>
+
+               <select id="opcion" name="opcion" required>
+
+                <option value="consulta">CONSULTA</option>
+
+                <option value="reseña">RESEÑA DE PRODUCTO</option>
+
+                <option value="devolucion">DEVOLUCION DE PRODUCTO</option>
+
+                <option value="quejas y reclamos">QUEJAS Y RECLAMOS</option>
+
+               </select>
+
+
+
+                <div>
+                    <button class="enviar" type="submit">ENVIAR <i class="fa-solid fa-check"></i></button>
+                    <button class="borrar" type="reset">BORRAR<i class="fa-solid fa-trash-can"></i></button>
+                </div>
+            </form>
+        </section>
+    </section>
+    <footer>
+    <div class="footer-wrapper">
+      <h3 class="h3-footer">SEGUINOS EN NUESTRAS REDES</h3>
+      <div class="iconos">
+      <i class="fa-brands fa-youtube"></i>
+  <i class="fa-brands fa-twitch"></i>
+  <i class="fa-brands fa-reddit-alien"></i>
+  <i class="fa-brands fa-facebook-f"></i>
+  <i class="fa-brands fa-x-twitter"></i>
+  <i class="fa-brands fa-instagram"></i>
+</div>
+      <ul class="ul-footer">
+        <li><a href="#">INICIO</a></li>
+        <li><a href="#">PRODUCTOS</a></li>
+        
+        <li><a href="#">CONTACTO</a></li>
+      
+      </ul>
+    </div>  
+    </footer>
+
+  </body>
+</html>
